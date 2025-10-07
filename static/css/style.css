@@ -1,0 +1,89 @@
+/* static/css/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* BACKGROUND WILL BE SET BY JAVASCRIPT */
+    background-color: #333; /* Fallback color */
+    background-size: cover;
+    background-position: center center;
+    transition: background-image 1s ease-in-out; /* Smooth transition for background change */
+    color: #fff;
+    padding: 20px;
+}
+
+
+.weather-container {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(8.5px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    color: #fff;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#city-input {
+    width: 70%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+#search-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #5887ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#search-btn:hover {
+    background-color: #4a75e2;
+}
+
+.weather-info .city {
+    font-size: 2.5em;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.weather-info .temp {
+    font-size: 5em;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.weather-info .description {
+    font-size: 1.5em;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 1.1em;
+}
